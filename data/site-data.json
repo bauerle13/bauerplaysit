@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:17:41.439Z",
+  "generatedAt": "2026-11-29T20:26:54.036Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -21,7 +21,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1622,
+      "views": 1627,
       "isShort": false
     },
     {
@@ -39,7 +39,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3364,
+      "views": 3372,
       "isShort": false
     },
     {
@@ -535,7 +535,7 @@
           "published": "2026-06-04T10:43:37+00:00",
           "url": "https://www.youtube.com/watch?v=9urDh77WXQU",
           "thumb": "https://i.ytimg.com/vi/9urDh77WXQU/hqdefault.jpg",
-          "views": 2128,
+          "views": 2130,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3365,
+          "views": 3372,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1623,
+          "views": 1627,
           "isShort": false
         },
         {
@@ -2537,8 +2537,8 @@
       "name": "Asset Migration Utility",
       "author": "StarQ",
       "summary": "Migrate assets from one source to another seamlessly.",
-      "version": "1.0.7",
-      "updated": "2026-09-18T20:47:38.000Z",
+      "version": "1.1.0",
+      "updated": "2026-11-29T12:47:52.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/2674fa31-851c-4eb7-906e-3847a7b566eb/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11890,7 +11890,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 36,
-    "online": 6
+    "online": 8
   },
   "patreonUrl": "",
   "warnings": []
