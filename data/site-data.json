@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:04:06.214Z",
+  "generatedAt": "2026-12-04T07:51:24.283Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-11-01T14:00:24+00:00",
       "url": "https://www.youtube.com/watch?v=uYTee-O6IPo",
       "thumb": "https://i.ytimg.com/vi/uYTee-O6IPo/hqdefault.jpg",
-      "views": 1319,
+      "views": 1320,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1635,
+      "views": 1636,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-10-02T16:55:02+00:00",
       "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
       "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-      "views": 3665,
+      "views": 3669,
       "isShort": false
     },
     {
@@ -39,7 +39,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3421,
+      "views": 3442,
       "isShort": false
     },
     {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3421,
+          "views": 3442,
           "isShort": false
         },
         {
@@ -856,7 +856,7 @@
           "published": "2026-10-02T16:55:02+00:00",
           "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
           "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-          "views": 3665,
+          "views": 3669,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1635,
+          "views": 1636,
           "isShort": false
         },
         {
@@ -5004,7 +5004,7 @@
       "author": "confusedlildevil",
       "summary": "Funfair",
       "version": "1.2",
-      "updated": "2026-08-23T08:23:11.000Z",
+      "updated": "2026-12-03T18:53:25.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/0f03cefd-aa5a-4f15-b7d1-22909ad1ab60/content/cover.jpg",
       "tags": [
         "Park",
@@ -6294,8 +6294,8 @@
       "name": "Map Texture Replacer",
       "author": "Cgameworld",
       "summary": "Map Texture Replacer",
-      "version": "3.0.1",
-      "updated": "2026-09-16T06:24:12.000Z",
+      "version": "4.0",
+      "updated": "2026-12-03T09:22:45.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/0692f07a-1f33-4992-ba6b-e75d89ce28bc/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -6705,7 +6705,7 @@
       "author": "PhenomX8",
       "summary": "Modern Industrial - Large Distribution Centers (NA)",
       "version": "1.1",
-      "updated": "2026-07-02T04:37:57.000Z",
+      "updated": "2026-12-03T15:38:59.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/f45828a9-5fc2-420b-81bc-b046eb6ad2b2/content/cover.jpg",
       "tags": [
         "Building",
@@ -6728,7 +6728,7 @@
       "author": "PhenomX8",
       "summary": "Modern Industrial - Small Distribution Centers, Plazas and Workshops",
       "version": "1.3",
-      "updated": "2026-07-02T04:00:21.000Z",
+      "updated": "2026-12-03T15:41:04.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/4fba6013-475c-42ab-8506-a86f7118e7c4/content/cover.jpg",
       "tags": [
         "Building",
@@ -7460,7 +7460,7 @@
       "author": "PhenomX8",
       "summary": "NA Basic Detailing Pack - Signs, Decals, etc",
       "version": "1.1",
-      "updated": "2026-06-23T06:48:54.000Z",
+      "updated": "2026-12-03T15:40:40.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/61bcb7a6-ebe1-49bc-95f5-64ee721edb44/content/cover.jpg",
       "tags": [
         "Prop",
@@ -7663,7 +7663,7 @@
       "author": "PhenomX8",
       "summary": "NA Shipping Containers Pack",
       "version": "1.3",
-      "updated": "2026-06-23T06:55:17.000Z",
+      "updated": "2026-12-03T15:41:33.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/192373f3-e491-478f-ab43-2f8cb3b95c7b/content/cover.jpg",
       "tags": [
         "Prop",
@@ -7687,7 +7687,7 @@
       "author": "PhenomX8",
       "summary": "North American Truck / Trailer Mega-Pack (76 Variations) [Props]",
       "version": "1.7",
-      "updated": "2026-06-23T07:07:41.000Z",
+      "updated": "2026-12-03T15:41:55.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/951595f7-533b-4da0-aadd-f8918a61225c/content/cover.jpg",
       "tags": [
         "Vehicle",
@@ -7713,7 +7713,7 @@
       "author": "PhenomX8",
       "summary": "North American Truck / Trailer Mega-Pack - Vehicles (76 Variations)",
       "version": "",
-      "updated": "2026-06-23T07:05:51.000Z",
+      "updated": "2026-12-03T15:37:04.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/97c67ee3-3ef4-45fa-9593-720f92387030/content/cover.jpg",
       "tags": [
         "Vehicle",
@@ -7836,8 +7836,8 @@
       "name": "Node Controller",
       "author": "Bruceyboy24804",
       "summary": "Lets you individually edit nodes",
-      "version": "1.5.2",
-      "updated": "2026-11-20T10:49:11.000Z",
+      "version": "1.6.0",
+      "updated": "2026-12-03T09:29:16.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/13ca264d-18d6-4755-aa64-54483ae08ee1/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -9573,7 +9573,7 @@
       "author": "PhenomX8",
       "summary": "Shipping Containers Pack (International) Trucks / Trains\r\n",
       "version": "1.7",
-      "updated": "2026-08-22T07:03:00.000Z",
+      "updated": "2026-12-03T15:42:23.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/ed3f6ebe-f911-4b95-8bdc-c1b812a7e8e9/content/cover.jpg",
       "tags": [
         "Prop",
@@ -9628,8 +9628,8 @@
       "name": "Simple Mod Checker Plus",
       "author": "StarQ",
       "summary": "Mod load notification, backup/restore game/mods settings/keybinds, and more tools.",
-      "version": "4.1.9",
-      "updated": "2026-11-10T15:06:15.000Z",
+      "version": "4.2.1",
+      "updated": "2026-12-03T22:06:04.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5599f857-1b79-46bf-b710-4388cda5e11f/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -9808,7 +9808,7 @@
       "author": "confusedlildevil",
       "summary": "Pack of 6 single courts",
       "version": "2",
-      "updated": "2026-09-27T15:56:35.000Z",
+      "updated": "2026-12-03T18:48:03.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/c6c64232-5090-4c4c-9164-1e8b7a2e46ed/content/cover.jpg",
       "tags": [
         "Park",
