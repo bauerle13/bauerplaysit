@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-04T07:51:24.283Z",
+  "generatedAt": "2026-12-04T20:44:07.787Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
     "url": "https://www.youtube.com/@BauerPlaysIt"
   },
   "videos": [
+    {
+      "id": "z3Tu460lgG4",
+      "title": "Building a Detailed Trainyard & Subway System from Scratch! | Cities Skylines 2",
+      "published": "2026-12-04T15:55:49+00:00",
+      "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
+      "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
+      "views": 49,
+      "isShort": false
+    },
     {
       "id": "uYTee-O6IPo",
       "title": "My Biggest MASS EXPANSION Ever | Cities Skylines 2",
@@ -30,7 +39,7 @@
       "published": "2026-10-02T16:55:02+00:00",
       "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
       "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-      "views": 3669,
+      "views": 3670,
       "isShort": false
     },
     {
@@ -39,7 +48,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3442,
+      "views": 3453,
       "isShort": false
     },
     {
@@ -111,7 +120,7 @@
       "published": "2026-04-24T17:01:03+00:00",
       "url": "https://www.youtube.com/watch?v=cKP_F2UvMBA",
       "thumb": "https://i.ytimg.com/vi/cKP_F2UvMBA/hqdefault.jpg",
-      "views": 2737,
+      "views": 2740,
       "isShort": false
     },
     {
@@ -131,15 +140,6 @@
       "thumb": "https://i.ytimg.com/vi/BA4CcpBo0JA/hqdefault.jpg",
       "views": 1555,
       "isShort": false
-    },
-    {
-      "id": "Fo_VG6CBAGc",
-      "title": "I Used the City Stations Expansion to Overhaul Transportation | Cities Skylines 2: Seabury (Ep18)",
-      "published": "2026-03-28T16:00:00+00:00",
-      "url": "https://www.youtube.com/watch?v=Fo_VG6CBAGc",
-      "thumb": "https://i.ytimg.com/vi/Fo_VG6CBAGc/hqdefault.jpg",
-      "views": 2110,
-      "isShort": false
     }
   ],
   "shorts": [],
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6592,
+          "views": 6594,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3442,
+          "views": 3453,
           "isShort": false
         },
         {
@@ -856,7 +856,7 @@
           "published": "2026-10-02T16:55:02+00:00",
           "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
           "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-          "views": 3669,
+          "views": 3670,
           "isShort": false
         },
         {
@@ -875,6 +875,15 @@
           "url": "https://www.youtube.com/watch?v=uYTee-O6IPo",
           "thumb": "https://i.ytimg.com/vi/uYTee-O6IPo/hqdefault.jpg",
           "views": 1320,
+          "isShort": false
+        },
+        {
+          "id": "z3Tu460lgG4",
+          "title": "Building a Detailed Trainyard & Subway System from Scratch! | Cities Skylines 2",
+          "published": "2026-12-04T15:55:49+00:00",
+          "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
+          "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
+          "views": 49,
           "isShort": false
         }
       ],
@@ -3940,8 +3949,8 @@
       "name": "CS KR Granite Curb Netlane",
       "author": "uzacha",
       "summary": "넷레인으로 구성된 한국형 보도 경계석입니다",
-      "version": "1.0.2",
-      "updated": "2026-12-02T15:13:55.000Z",
+      "version": "1.0.3",
+      "updated": "2026-12-04T17:35:21.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5f3f3ff9-a946-4e59-9318-41088ad77c5b/content/cover.jpg",
       "tags": [
         "Prop",
@@ -3959,8 +3968,8 @@
       "name": "CS KR Guardrail Netlane",
       "author": "uzacha",
       "summary": "넷레인으로 구성된 한국형 가드레일입니다",
-      "version": "1.0.3",
-      "updated": "2026-12-02T15:13:52.000Z",
+      "version": "1.0.4",
+      "updated": "2026-12-04T17:35:03.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/f392e24e-2871-4e03-8184-9ed80f85cda3/content/cover.jpg",
       "tags": [
         "Prop",
@@ -3978,8 +3987,8 @@
       "name": "CS KR Motorway Median Fence Netlane",
       "author": "uzacha",
       "summary": "넷레인으로 구성된 한국형 중앙분리대 펜스입니다",
-      "version": "1.0.3",
-      "updated": "2026-12-02T15:14:02.000Z",
+      "version": "1.0.4",
+      "updated": "2026-12-04T17:35:55.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/8256dd9a-cb59-4f1b-9555-567a3e7e7e83/content/cover.jpg",
       "tags": [
         "Prop",
@@ -4595,8 +4604,8 @@
       "name": "ExtraDetailingTools",
       "author": "Triton Supreme",
       "summary": "This mod gives you access to a bunch of useful tools and assets for detailing your city.",
-      "version": "1.3.0",
-      "updated": "2026-12-02T16:32:01.000Z",
+      "version": "1.3.1",
+      "updated": "2026-12-04T09:42:11.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/c1fbb82f-c441-4ac3-a158-017170becdcf/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -9628,8 +9637,8 @@
       "name": "Simple Mod Checker Plus",
       "author": "StarQ",
       "summary": "Mod load notification, backup/restore game/mods settings/keybinds, and more tools.",
-      "version": "4.2.1",
-      "updated": "2026-12-03T22:06:04.000Z",
+      "version": "4.2.2",
+      "updated": "2026-12-04T14:42:29.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5599f857-1b79-46bf-b710-4388cda5e11f/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -10037,8 +10046,8 @@
       "name": "Static Ploppables 01: Base Game",
       "author": "StarQ",
       "summary": "Add-on for Static Ploppables, \"Base Game\"",
-      "version": "7.0.1",
-      "updated": "2026-04-08T02:58:31.000Z",
+      "version": "7.0.2",
+      "updated": "2026-12-04T10:08:09.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/11022345-a340-4009-8b54-5260e62f8e55/content/cover.jpg",
       "tags": [
         "Building",
@@ -11003,8 +11012,8 @@
       "name": "Transit Planner",
       "author": "Bruceyboy24804",
       "summary": "Schedules, timetables, fares and fleets per transit line, plus a network map and an infoview that shows where your transit is failing.",
-      "version": "1.0",
-      "updated": "2026-09-26T17:19:49.000Z",
+      "version": "1.1",
+      "updated": "2026-12-04T10:43:56.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/6b3b90ad-bb2b-4b1a-9de3-7249e1dd779d/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11890,7 +11899,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 36,
-    "online": 4
+    "online": 7
   },
   "patreonUrl": "",
   "warnings": []
