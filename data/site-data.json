@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:23:55.579Z",
+  "generatedAt": "2026-12-06T07:24:27.942Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 730,
+      "views": 874,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-11-01T14:00:24+00:00",
       "url": "https://www.youtube.com/watch?v=uYTee-O6IPo",
       "thumb": "https://i.ytimg.com/vi/uYTee-O6IPo/hqdefault.jpg",
-      "views": 1322,
+      "views": 1326,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1639,
+      "views": 1640,
       "isShort": false
     },
     {
@@ -39,7 +39,7 @@
       "published": "2026-10-02T16:55:02+00:00",
       "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
       "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-      "views": 3673,
+      "views": 3674,
       "isShort": false
     },
     {
@@ -48,7 +48,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3497,
+      "views": 3510,
       "isShort": false
     },
     {
@@ -138,7 +138,7 @@
       "published": "2026-04-04T17:04:41+00:00",
       "url": "https://www.youtube.com/watch?v=BA4CcpBo0JA",
       "thumb": "https://i.ytimg.com/vi/BA4CcpBo0JA/hqdefault.jpg",
-      "views": 1556,
+      "views": 1563,
       "isShort": false
     }
   ],
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3501,
+          "views": 3511,
           "isShort": false
         },
         {
@@ -856,7 +856,7 @@
           "published": "2026-10-02T16:55:02+00:00",
           "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
           "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-          "views": 3673,
+          "views": 3674,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1639,
+          "views": 1640,
           "isShort": false
         },
         {
@@ -874,7 +874,7 @@
           "published": "2026-11-01T14:00:24+00:00",
           "url": "https://www.youtube.com/watch?v=uYTee-O6IPo",
           "thumb": "https://i.ytimg.com/vi/uYTee-O6IPo/hqdefault.jpg",
-          "views": 1324,
+          "views": 1328,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 730,
+          "views": 874,
           "isShort": false
         }
       ],
@@ -3111,8 +3111,8 @@
       "name": "Bridge Builder",
       "author": "cxhe",
       "summary": "Create custom bridges from available roads and tracks, with 3D previews and supported double-deck styles.",
-      "version": "26.11.20",
-      "updated": "2026-11-20T15:58:46.000Z",
+      "version": "26.12.6",
+      "updated": "2026-12-05T21:32:20.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/8f410882-e031-4dca-b569-2e049c9b08d4/content/cover.jpg",
       "tags": [
         "Code Mod",
@@ -10723,7 +10723,7 @@
       "author": "Tigon Ologdring",
       "summary": "Tigon's Big Trains Pack",
       "version": "1.0.1",
-      "updated": "2026-12-02T15:59:36.000Z",
+      "updated": "2026-12-05T20:59:15.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/4d8cd246-de9a-4f55-8c92-a2f1bbc1abb5/content/cover.jpg",
       "tags": [
         "Vehicle",
@@ -10776,7 +10776,7 @@
       "author": "Tigon Ologdring",
       "summary": "A set of new tram infrastructure assets including new non-road-based track, smaller tram depots, two-way single track and a new small streetcar.",
       "version": "1.0.0",
-      "updated": "2026-12-02T15:58:55.000Z",
+      "updated": "2026-12-05T20:57:00.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/7134702f-5942-4ab7-8fbf-e28815b3810e/content/cover.jpg",
       "tags": [
         "Prefab",
@@ -10797,7 +10797,7 @@
       "author": "Tigon Ologdring",
       "summary": "A set of rail infrastructure assets including freight stations, rail depots, tracks and trains.",
       "version": "2.0.5",
-      "updated": "2026-12-02T15:58:38.000Z",
+      "updated": "2026-12-05T20:56:14.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/751e8ca1-4d92-4999-a284-2b13555af457/content/cover.jpg",
       "tags": [
         "Vehicle",
@@ -11899,7 +11899,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 36,
-    "online": 8
+    "online": 5
   },
   "patreonUrl": "",
   "warnings": []
