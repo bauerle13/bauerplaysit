@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:54:48.890Z",
+  "generatedAt": "2026-12-08T18:12:14.729Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1062,
+      "views": 1083,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1648,
+      "views": 1649,
       "isShort": false
     },
     {
@@ -48,7 +48,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3532,
+      "views": 3543,
       "isShort": false
     },
     {
@@ -75,7 +75,7 @@
       "published": "2026-06-15T12:52:13+00:00",
       "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
       "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-      "views": 2647,
+      "views": 2649,
       "isShort": false
     },
     {
@@ -120,7 +120,7 @@
       "published": "2026-04-24T17:01:03+00:00",
       "url": "https://www.youtube.com/watch?v=cKP_F2UvMBA",
       "thumb": "https://i.ytimg.com/vi/cKP_F2UvMBA/hqdefault.jpg",
-      "views": 2747,
+      "views": 2749,
       "isShort": false
     },
     {
@@ -129,7 +129,7 @@
       "published": "2026-04-16T16:00:04+00:00",
       "url": "https://www.youtube.com/watch?v=0Rx63IuM_8w",
       "thumb": "https://i.ytimg.com/vi/0Rx63IuM_8w/hqdefault.jpg",
-      "views": 823,
+      "views": 827,
       "isShort": false
     },
     {
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6599,
+          "views": 6600,
           "isShort": false
         },
         {
@@ -212,7 +212,7 @@
           "published": "2026-02-07T17:00:41+00:00",
           "url": "https://www.youtube.com/watch?v=SbrICh86h1A",
           "thumb": "https://i.ytimg.com/vi/SbrICh86h1A/hqdefault.jpg",
-          "views": 1736,
+          "views": 1738,
           "isShort": false
         },
         {
@@ -221,7 +221,7 @@
           "published": "2026-02-13T15:23:38+00:00",
           "url": "https://www.youtube.com/watch?v=4s6OYCCL3V0",
           "thumb": "https://i.ytimg.com/vi/4s6OYCCL3V0/hqdefault.jpg",
-          "views": 3077,
+          "views": 3078,
           "isShort": false
         },
         {
@@ -544,7 +544,7 @@
           "published": "2026-06-15T12:52:13+00:00",
           "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
           "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-          "views": 2647,
+          "views": 2649,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3532,
+          "views": 3544,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1648,
+          "views": 1649,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1062,
+          "views": 1086,
           "isShort": false
         }
       ],
@@ -3111,8 +3111,8 @@
       "name": "Bridge Builder",
       "author": "cxhe",
       "summary": "Create custom bridges from available roads and tracks, with 3D previews and supported double-deck styles.",
-      "version": "26.12.6",
-      "updated": "2026-12-05T21:32:20.000Z",
+      "version": "26.12.9",
+      "updated": "2026-12-08T16:35:37.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/8f410882-e031-4dca-b569-2e049c9b08d4/content/cover.jpg",
       "tags": [
         "Code Mod",
@@ -8542,7 +8542,7 @@
       "author": "artytc",
       "summary": "A prop pack consist of precast concrete staircases and stair landings.",
       "version": "",
-      "updated": "2025-12-12T17:33:57.000Z",
+      "updated": "2026-12-08T05:15:15.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/07e39146-c337-4865-9772-51c651edfa43/content/cover.jpg",
       "tags": [
         "Prop",
@@ -8675,7 +8675,7 @@
       "author": "artytc",
       "summary": "A prop pack that contains raised curbs and planters in various sizes and shapes.",
       "version": "",
-      "updated": "2026-08-09T15:40:40.000Z",
+      "updated": "2026-12-08T05:14:47.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/0021ed22-d598-4929-aea1-918b8d4fbcb7/content/cover.jpg",
       "tags": [
         "Park",
@@ -10007,7 +10007,7 @@
       "author": "artytc",
       "summary": "This is a prop pack containing stair guardrails in various sizes and materials. The props work together with my previously published Precast Stairs Prop Pack.",
       "version": "",
-      "updated": "2025-12-29T05:35:45.000Z",
+      "updated": "2026-12-08T05:15:49.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5de86df1-6ad1-4136-97b0-399d8f08cbd3/content/cover.jpg",
       "tags": [
         "Park",
@@ -11901,7 +11901,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 36,
-    "online": 8
+    "online": 10
   },
   "patreonUrl": "",
   "warnings": []
