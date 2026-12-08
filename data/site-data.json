@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:58:27.355Z",
+  "generatedAt": "2026-12-08T01:54:48.890Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1031,
+      "views": 1062,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1645,
+      "views": 1648,
       "isShort": false
     },
     {
@@ -48,7 +48,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3526,
+      "views": 3532,
       "isShort": false
     },
     {
@@ -75,7 +75,7 @@
       "published": "2026-06-15T12:52:13+00:00",
       "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
       "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-      "views": 2649,
+      "views": 2647,
       "isShort": false
     },
     {
@@ -120,7 +120,7 @@
       "published": "2026-04-24T17:01:03+00:00",
       "url": "https://www.youtube.com/watch?v=cKP_F2UvMBA",
       "thumb": "https://i.ytimg.com/vi/cKP_F2UvMBA/hqdefault.jpg",
-      "views": 2742,
+      "views": 2747,
       "isShort": false
     },
     {
@@ -129,7 +129,7 @@
       "published": "2026-04-16T16:00:04+00:00",
       "url": "https://www.youtube.com/watch?v=0Rx63IuM_8w",
       "thumb": "https://i.ytimg.com/vi/0Rx63IuM_8w/hqdefault.jpg",
-      "views": 822,
+      "views": 823,
       "isShort": false
     },
     {
@@ -544,7 +544,7 @@
           "published": "2026-06-15T12:52:13+00:00",
           "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
           "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-          "views": 2649,
+          "views": 2647,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3528,
+          "views": 3532,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1645,
+          "views": 1648,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1031,
+          "views": 1062,
           "isShort": false
         }
       ],
@@ -1629,7 +1629,7 @@
       "author": "elGendo87",
       "summary": "Moss and Rust decal pack to use with Extra Assets Importer mod.",
       "version": "1.3.0",
-      "updated": "2026-07-31T22:55:24.000Z",
+      "updated": "2026-12-07T14:07:58.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/716f454e-f0c6-4d20-b4f1-47a3a5955c54/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1790,7 +1790,7 @@
       "author": "elGendo87",
       "summary": "Decal Pack to use with Extra Assets Importer",
       "version": "1.1",
-      "updated": "2024-12-11T14:51:03.000Z",
+      "updated": "2026-12-07T14:09:06.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/fe91e244-4b57-4c10-8eb9-1ab71646022b/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1847,7 +1847,7 @@
       "author": "elGendo87",
       "summary": "Decal pack to use with Extra Assets Importer mod",
       "version": "1.2",
-      "updated": "2025-05-11T23:56:58.000Z",
+      "updated": "2026-12-07T14:10:38.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/c63929ab-2deb-4f8e-996e-a408c3e32d45/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -2145,8 +2145,8 @@
       "name": "Advanced Building Control",
       "author": "StarQ",
       "summary": "Modify buildings to your heart's content (within limits).",
-      "version": "2.4.2",
-      "updated": "2026-12-02T15:34:25.000Z",
+      "version": "2.4.3",
+      "updated": "2026-12-07T13:10:38.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/1726203c-e8ac-491d-8f9c-4ec7441bcf21/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -8771,8 +8771,8 @@
       "name": "Realistic PathFinding",
       "author": "ruzbeh0",
       "summary": "Make CS2 routing feel real: Pathfinding behaves in a more realistic way",
-      "version": "0.9.8",
-      "updated": "2026-12-03T01:38:56.000Z",
+      "version": "0.9.9",
+      "updated": "2026-12-07T19:17:56.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/29096d84-a331-4012-9e4e-83f251153218/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -10046,9 +10046,9 @@
       "url": "https://mods.paradoxplaza.com/mods/128043/Windows",
       "name": "Static Ploppables 01: Base Game",
       "author": "StarQ",
-      "summary": "Add-on for Static Ploppables, \"Base Game\"",
-      "version": "7.0.2",
-      "updated": "2026-12-04T10:08:09.000Z",
+      "summary": "Static Ploppables add-on for \"Base Game\", \"Treasure Hunt\" DLC, \"Paradox Account\" DLC, \"San Francisco\" DLC, \"Landmark Buildings\" DLC and \"Newsletter\" DLC.",
+      "version": "8.0.0",
+      "updated": "2026-12-07T12:10:57.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/11022345-a340-4009-8b54-5260e62f8e55/content/cover.jpg",
       "tags": [
         "Building",
@@ -10069,9 +10069,9 @@
       "url": "https://mods.paradoxplaza.com/mods/128222/Windows",
       "name": "Static Ploppables 02: French Pack",
       "author": "StarQ",
-      "summary": "Add-on for Static Ploppables, \"French Pack\" Region Pack",
-      "version": "",
-      "updated": "2025-12-15T17:24:05.000Z",
+      "summary": "Static Ploppables add-on for \"French Pack\" RP.",
+      "version": "8.0.0",
+      "updated": "2026-12-07T12:11:27.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/56cb64c3-2510-4a7b-9e0b-f493923c14a1/content/cover.jpg",
       "tags": [
         "Building",
@@ -10088,9 +10088,9 @@
       "url": "https://mods.paradoxplaza.com/mods/128225/Windows",
       "name": "Static Ploppables 05: Modern Architecture",
       "author": "StarQ",
-      "summary": "Add-on for Static Ploppables, \"Modern Architecture\" Creator Pack",
-      "version": "",
-      "updated": "2025-12-13T20:59:36.000Z",
+      "summary": "Static Ploppables add-on for \"Modern Architecture\" DLC.",
+      "version": "8.0.0",
+      "updated": "2026-12-07T12:12:32.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/f0df7408-e96c-41bc-bc9a-1f40f14ec40e/content/cover.jpg",
       "tags": [
         "Building",
@@ -10108,9 +10108,9 @@
       "url": "https://mods.paradoxplaza.com/mods/128226/Windows",
       "name": "Static Ploppables 06: Urban Promenades",
       "author": "StarQ",
-      "summary": "Add-on for Static Ploppables, \"Urban Promenades\" Creator Pack",
-      "version": "",
-      "updated": "2025-12-13T21:00:36.000Z",
+      "summary": "Static Ploppables add-on for \"Urban Promenades\" DLC.",
+      "version": "8.0.0",
+      "updated": "2026-12-07T12:13:10.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/75ff9a22-90cc-49a0-9f87-8e4b8b7c97cd/content/cover.jpg",
       "tags": [
         "Building",
@@ -10127,9 +10127,9 @@
       "url": "https://mods.paradoxplaza.com/mods/128233/Windows",
       "name": "Static Ploppables 10: US Southwest Pack",
       "author": "StarQ",
-      "summary": "Add-on for Static Ploppables, \"US Southwest Pack\" Region Pack",
-      "version": "",
-      "updated": "2025-12-13T21:08:00.000Z",
+      "summary": "Static Ploppables add-on for \"US Southwest Pack\" RP.",
+      "version": "8.0.0",
+      "updated": "2026-12-07T12:15:30.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/81ca8d0e-ebe4-4e3b-8566-55d3e0d096fa/content/cover.jpg",
       "tags": [
         "Building",
@@ -10146,9 +10146,9 @@
       "url": "https://mods.paradoxplaza.com/mods/128236/Windows",
       "name": "Static Ploppables 13: Mediterranean Heritage",
       "author": "StarQ",
-      "summary": "Add-on for Static Ploppables, \"Mediterranean Heritage\" Creator Pack",
-      "version": "",
-      "updated": "2025-12-13T21:10:53.000Z",
+      "summary": "Static Ploppables add-on for \"Mediterranean Heritage\" DLC.",
+      "version": "8.0.0",
+      "updated": "2026-12-07T12:17:24.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/9daeeedc-5d6c-4670-8cf4-1ff00434d591/content/cover.jpg",
       "tags": [
         "Building",
@@ -10165,9 +10165,9 @@
       "url": "https://mods.paradoxplaza.com/mods/140428/Windows",
       "name": "Static Ploppables 20: Office Evolution",
       "author": "StarQ",
-      "summary": "Add-on for Static Ploppables, \"Base Game\"",
-      "version": "7.0.1",
-      "updated": "2026-04-08T03:12:57.000Z",
+      "summary": "Static Ploppables add-on for \"Office Evolution\" DLC.",
+      "version": "8.0.0",
+      "updated": "2026-12-07T12:20:30.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/455a3e30-404d-4e66-8a90-0b0a162a898f/content/cover.jpg",
       "tags": [
         "Building",
@@ -10185,8 +10185,8 @@
       "name": "Static Ploppables Dependency",
       "author": "StarQ",
       "summary": "UI Dependency for all Static Ploppables packs.",
-      "version": "8.0.0",
-      "updated": "2026-12-06T16:23:46.000Z",
+      "version": "8.0.1",
+      "updated": "2026-12-07T12:54:53.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/58c12abf-af3f-40eb-84f6-f17523ecf103/content/cover.jpg",
       "tags": [
         "Prefab",
@@ -11827,8 +11827,8 @@
       "name": "Write Everywhere",
       "author": "klyte45",
       "summary": "Write texts in the CS2 world!",
-      "version": "2.1.0.6",
-      "updated": "2026-12-05T02:03:17.000Z",
+      "version": "2.1.0.7",
+      "updated": "2026-12-07T10:44:12.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/b1036b05-7829-40bc-a213-0cb9c0b8035b/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11901,7 +11901,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 36,
-    "online": 5
+    "online": 8
   },
   "patreonUrl": "",
   "warnings": []
