@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:42:14.620Z",
+  "generatedAt": "2026-12-09T20:45:49.349Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1091,
+      "views": 1108,
       "isShort": false
     },
     {
@@ -48,7 +48,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3550,
+      "views": 3563,
       "isShort": false
     },
     {
@@ -120,7 +120,7 @@
       "published": "2026-04-24T17:01:03+00:00",
       "url": "https://www.youtube.com/watch?v=cKP_F2UvMBA",
       "thumb": "https://i.ytimg.com/vi/cKP_F2UvMBA/hqdefault.jpg",
-      "views": 2749,
+      "views": 2750,
       "isShort": false
     },
     {
@@ -221,7 +221,7 @@
           "published": "2026-02-13T15:23:38+00:00",
           "url": "https://www.youtube.com/watch?v=4s6OYCCL3V0",
           "thumb": "https://i.ytimg.com/vi/4s6OYCCL3V0/hqdefault.jpg",
-          "views": 3078,
+          "views": 3079,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3550,
+          "views": 3563,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1090,
+          "views": 1108,
           "isShort": false
         }
       ],
@@ -9638,8 +9638,8 @@
       "name": "Simple Mod Checker Plus",
       "author": "StarQ",
       "summary": "Mod load notification, backup/restore game/mods settings/keybinds, and more tools.",
-      "version": "4.2.2",
-      "updated": "2026-12-04T14:42:29.000Z",
+      "version": "4.2.3",
+      "updated": "2026-12-09T16:25:19.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5599f857-1b79-46bf-b710-4388cda5e11f/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11014,8 +11014,8 @@
       "name": "Transit Planner",
       "author": "Bruceyboy24804",
       "summary": "Schedules, timetables, fares and fleets per transit line, plus a network map and an infoview that shows where your transit is failing.",
-      "version": "1.1",
-      "updated": "2026-12-04T10:43:56.000Z",
+      "version": "1.2",
+      "updated": "2026-12-09T09:25:31.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/6b3b90ad-bb2b-4b1a-9de3-7249e1dd779d/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11827,8 +11827,8 @@
       "name": "Write Everywhere",
       "author": "klyte45",
       "summary": "Write texts in the CS2 world!",
-      "version": "2.1.0.7",
-      "updated": "2026-12-07T10:44:12.000Z",
+      "version": "2.1.0.10",
+      "updated": "2026-12-09T10:36:35.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/b1036b05-7829-40bc-a213-0cb9c0b8035b/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11900,8 +11900,8 @@
     "invite": "https://discord.gg/yuy7VwXuGu",
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
-    "members": 36,
-    "online": 6
+    "members": 35,
+    "online": 5
   },
   "patreonUrl": "",
   "warnings": []
