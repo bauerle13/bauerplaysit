@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:10:31.764Z",
+  "generatedAt": "2026-12-12T05:48:36.291Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -3313,8 +3313,8 @@
       "name": "Change Company",
       "author": "rcav8tr",
       "summary": "Mod with 6 main features: Change Company, Production Balance, Lock Company, Company Workplaces, Company Storage, and Company Vehicles.",
-      "version": "4.2.4",
-      "updated": "2026-12-02T16:03:11.000Z",
+      "version": "4.2.5",
+      "updated": "2026-12-11T15:53:11.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/41510076-765c-4482-81e8-5edc0a2fba0a/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11901,10 +11901,14 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 5
+    "online": 6
   },
   "patreonUrl": "",
   "warnings": [
-    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)"
+    "YouTube channel: 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCH7D_HFfO4HscLAqmBNbgDg",
+    "Playlist \"Seabury\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_5nX0tw2dLaSRIJ2FS8iEeQ",
+    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)",
+    "Playlist \"Saint Laurens Island\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_4lE2vF2S6m8z-SM1eTM0dO",
+    "Playlist \"Oakhaven\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLMvwpovHlhwM"
   ]
 }
