@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:18:46.353Z",
+  "generatedAt": "2026-12-14T07:47:25.987Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -3111,8 +3111,8 @@
       "name": "Bridge Builder",
       "author": "cxhe",
       "summary": "Create custom bridges from available roads and tracks, with 3D previews and supported double-deck styles.",
-      "version": "26.12.9",
-      "updated": "2026-12-08T16:35:37.000Z",
+      "version": "26.12.13",
+      "updated": "2026-12-13T14:15:55.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/8f410882-e031-4dca-b569-2e049c9b08d4/content/cover.jpg",
       "tags": [
         "Code Mod",
@@ -8720,7 +8720,7 @@
       "author": "StarQ",
       "summary": "Adds 'Apple' as a Electronics Company",
       "version": "25.06.11",
-      "updated": "2025-06-11T17:37:22.000Z",
+      "updated": "2026-12-14T01:04:57.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/b62ae615-bff2-42b8-b56d-e82e587db7bb/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -8737,7 +8737,7 @@
       "author": "StarQ",
       "summary": "Adds 7 real world oil/fuel/gas companies",
       "version": "25.06.11",
-      "updated": "2025-06-11T17:36:23.000Z",
+      "updated": "2026-12-14T01:05:11.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/65b6eca0-b389-4cb4-af69-daac3dc270b1/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -9582,8 +9582,8 @@
       "name": "Shipping Containers Pack (International) Trucks/Trains/Props",
       "author": "PhenomX8",
       "summary": "Shipping Containers Pack (International) Trucks / Trains\r\n",
-      "version": "1.7",
-      "updated": "2026-12-03T15:42:23.000Z",
+      "version": "1.8",
+      "updated": "2026-12-13T22:01:43.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/ed3f6ebe-f911-4b95-8bdc-c1b812a7e8e9/content/cover.jpg",
       "tags": [
         "Prop",
@@ -10951,8 +10951,8 @@
       "name": "Tourism Overhaul",
       "author": "Meapy",
       "summary": "Fixes the tourism simulation: tourists arrive by plane, ferry and cruise ship, spend money in your shops, hotels and motels get their own zones, and the numbers finally mean something.",
-      "version": "2.2.0",
-      "updated": "2026-12-02T17:28:09.000Z",
+      "version": "2.3.0",
+      "updated": "2026-12-13T17:32:05.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/f9676f05-8a4f-447e-a2fb-a90b1a722315/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11901,10 +11901,14 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 6
+    "online": 4
   },
   "patreonUrl": "",
   "warnings": [
-    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)"
+    "YouTube channel: 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCH7D_HFfO4HscLAqmBNbgDg",
+    "Playlist \"Seabury\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_5nX0tw2dLaSRIJ2FS8iEeQ",
+    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)",
+    "Playlist \"Saint Laurens Island\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_4lE2vF2S6m8z-SM1eTM0dO",
+    "Playlist \"Oakhaven\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLMvwpovHlhwM"
   ]
 }
