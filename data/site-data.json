@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:47:25.987Z",
+  "generatedAt": "2026-12-15T10:00:26.956Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -7,12 +7,21 @@
   },
   "videos": [
     {
+      "id": "LwQ00aM1v_4",
+      "title": "Fishing for the MONEY by Building a Fishing Industry | Cities Skylines 2",
+      "published": "2026-12-13T21:28:35+00:00",
+      "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
+      "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
+      "views": 531,
+      "isShort": false
+    },
+    {
       "id": "z3Tu460lgG4",
       "title": "Building a Detailed Trainyard & Subway System from Scratch! | Cities Skylines 2",
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1150,
+      "views": 1159,
       "isShort": false
     },
     {
@@ -21,7 +30,7 @@
       "published": "2026-11-01T14:00:24+00:00",
       "url": "https://www.youtube.com/watch?v=uYTee-O6IPo",
       "thumb": "https://i.ytimg.com/vi/uYTee-O6IPo/hqdefault.jpg",
-      "views": 1328,
+      "views": 1330,
       "isShort": false
     },
     {
@@ -30,7 +39,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1653,
+      "views": 1658,
       "isShort": false
     },
     {
@@ -39,7 +48,7 @@
       "published": "2026-10-02T16:55:02+00:00",
       "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
       "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-      "views": 3678,
+      "views": 3680,
       "isShort": false
     },
     {
@@ -48,7 +57,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 3617,
+      "views": 3784,
       "isShort": false
     },
     {
@@ -57,7 +66,7 @@
       "published": "2026-07-22T14:49:03+00:00",
       "url": "https://www.youtube.com/watch?v=LxHd33M5Uds",
       "thumb": "https://i.ytimg.com/vi/LxHd33M5Uds/hqdefault.jpg",
-      "views": 876,
+      "views": 877,
       "isShort": false
     },
     {
@@ -75,7 +84,7 @@
       "published": "2026-06-15T12:52:13+00:00",
       "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
       "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-      "views": 2650,
+      "views": 2652,
       "isShort": false
     },
     {
@@ -93,7 +102,7 @@
       "published": "2026-05-24T12:24:57+00:00",
       "url": "https://www.youtube.com/watch?v=u6eb3wWjbBc",
       "thumb": "https://i.ytimg.com/vi/u6eb3wWjbBc/hqdefault.jpg",
-      "views": 1064,
+      "views": 1065,
       "isShort": false
     },
     {
@@ -102,7 +111,7 @@
       "published": "2026-05-16T18:00:36+00:00",
       "url": "https://www.youtube.com/watch?v=jy3wAV8K6Xg",
       "thumb": "https://i.ytimg.com/vi/jy3wAV8K6Xg/hqdefault.jpg",
-      "views": 2378,
+      "views": 2379,
       "isShort": false
     },
     {
@@ -131,15 +140,6 @@
       "thumb": "https://i.ytimg.com/vi/0Rx63IuM_8w/hqdefault.jpg",
       "views": 827,
       "isShort": false
-    },
-    {
-      "id": "BA4CcpBo0JA",
-      "title": "We Needed Tourism, So Let's Create a Riverwalk! | Cities Skylines 2: Seabury (Ep19)",
-      "published": "2026-04-04T17:04:41+00:00",
-      "url": "https://www.youtube.com/watch?v=BA4CcpBo0JA",
-      "thumb": "https://i.ytimg.com/vi/BA4CcpBo0JA/hqdefault.jpg",
-      "views": 1573,
-      "isShort": false
     }
   ],
   "shorts": [],
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6605,
+          "views": 6606,
           "isShort": false
         },
         {
@@ -176,7 +176,7 @@
           "published": "2026-01-23T12:05:50+00:00",
           "url": "https://www.youtube.com/watch?v=aoQX8Y1Ahuw",
           "thumb": "https://i.ytimg.com/vi/aoQX8Y1Ahuw/hqdefault.jpg",
-          "views": 1009,
+          "views": 1015,
           "isShort": false
         },
         {
@@ -203,7 +203,7 @@
           "published": "2026-02-03T13:00:17+00:00",
           "url": "https://www.youtube.com/watch?v=6kzIs_trhEE",
           "thumb": "https://i.ytimg.com/vi/6kzIs_trhEE/hqdefault.jpg",
-          "views": 1263,
+          "views": 1264,
           "isShort": false
         },
         {
@@ -517,7 +517,7 @@
           "published": "2026-05-16T18:00:36+00:00",
           "url": "https://www.youtube.com/watch?v=jy3wAV8K6Xg",
           "thumb": "https://i.ytimg.com/vi/jy3wAV8K6Xg/hqdefault.jpg",
-          "views": 2378,
+          "views": 2379,
           "isShort": false
         },
         {
@@ -526,7 +526,7 @@
           "published": "2026-05-24T12:24:57+00:00",
           "url": "https://www.youtube.com/watch?v=u6eb3wWjbBc",
           "thumb": "https://i.ytimg.com/vi/u6eb3wWjbBc/hqdefault.jpg",
-          "views": 1064,
+          "views": 1065,
           "isShort": false
         },
         {
@@ -544,7 +544,7 @@
           "published": "2026-06-15T12:52:13+00:00",
           "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
           "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-          "views": 2650,
+          "views": 2652,
           "isShort": false
         },
         {
@@ -562,7 +562,7 @@
           "published": "2026-07-22T14:49:03+00:00",
           "url": "https://www.youtube.com/watch?v=LxHd33M5Uds",
           "thumb": "https://i.ytimg.com/vi/LxHd33M5Uds/hqdefault.jpg",
-          "views": 876,
+          "views": 877,
           "isShort": false
         }
       ],
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 3619,
+          "views": 3784,
           "isShort": false
         },
         {
@@ -856,7 +856,7 @@
           "published": "2026-10-02T16:55:02+00:00",
           "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
           "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-          "views": 3678,
+          "views": 3680,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1653,
+          "views": 1658,
           "isShort": false
         },
         {
@@ -874,7 +874,7 @@
           "published": "2026-11-01T14:00:24+00:00",
           "url": "https://www.youtube.com/watch?v=uYTee-O6IPo",
           "thumb": "https://i.ytimg.com/vi/uYTee-O6IPo/hqdefault.jpg",
-          "views": 1328,
+          "views": 1330,
           "isShort": false
         },
         {
@@ -883,7 +883,16 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1150,
+          "views": 1159,
+          "isShort": false
+        },
+        {
+          "id": "LwQ00aM1v_4",
+          "title": "Fishing for the MONEY by Building a Fishing Industry | Cities Skylines 2",
+          "published": "2026-12-13T21:28:35+00:00",
+          "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
+          "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
+          "views": 531,
           "isShort": false
         }
       ],
@@ -6182,7 +6191,7 @@
       "author": "cubanbread3",
       "summary": "38 North-American logistics warehouses and mega distribution centers (78-610 m), dock-high and grade-level, working truck docks, recolorable, full LODs. Needs 1 companion mod (installs 3 prop mods).",
       "version": "5.0",
-      "updated": "2026-10-22T17:04:52.000Z",
+      "updated": "2026-12-14T16:51:54.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/bbaeaa4f-a79a-4769-8c99-e5264cc28bcd/content/cover.jpg",
       "tags": [
         "Building",
@@ -11901,14 +11910,10 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 4
+    "online": 3
   },
   "patreonUrl": "",
   "warnings": [
-    "YouTube channel: 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCH7D_HFfO4HscLAqmBNbgDg",
-    "Playlist \"Seabury\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_5nX0tw2dLaSRIJ2FS8iEeQ",
-    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)",
-    "Playlist \"Saint Laurens Island\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_4lE2vF2S6m8z-SM1eTM0dO",
-    "Playlist \"Oakhaven\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLMvwpovHlhwM"
+    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)"
   ]
 }
