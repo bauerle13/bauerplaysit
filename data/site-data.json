@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:54:42.112Z",
+  "generatedAt": "2026-12-17T21:59:19.641Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1016,
+      "views": 1027,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1166,
+      "views": 1167,
       "isShort": false
     },
     {
@@ -39,7 +39,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1659,
+      "views": 1660,
       "isShort": false
     },
     {
@@ -57,7 +57,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 4169,
+      "views": 4224,
       "isShort": false
     },
     {
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6612,
+          "views": 6619,
           "isShort": false
         },
         {
@@ -221,7 +221,7 @@
           "published": "2026-02-13T15:23:38+00:00",
           "url": "https://www.youtube.com/watch?v=4s6OYCCL3V0",
           "thumb": "https://i.ytimg.com/vi/4s6OYCCL3V0/hqdefault.jpg",
-          "views": 3079,
+          "views": 3080,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 4203,
+          "views": 4224,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1659,
+          "views": 1660,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1166,
+          "views": 1167,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 1016,
+          "views": 1027,
           "isShort": false
         }
       ],
@@ -7706,7 +7706,7 @@
       "author": "PhenomX8",
       "summary": "North American Truck / Trailer Mega-Pack (76 Variations) [Props]",
       "version": "1.7",
-      "updated": "2026-12-03T15:41:55.000Z",
+      "updated": "2026-12-17T18:58:13.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/951595f7-533b-4da0-aadd-f8918a61225c/content/cover.jpg",
       "tags": [
         "Vehicle",
@@ -9592,7 +9592,7 @@
       "author": "PhenomX8",
       "summary": "Shipping Containers Pack (International) Trucks / Trains\r\n",
       "version": "1.8",
-      "updated": "2026-12-13T22:01:43.000Z",
+      "updated": "2026-12-17T18:58:50.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/ed3f6ebe-f911-4b95-8bdc-c1b812a7e8e9/content/cover.jpg",
       "tags": [
         "Prop",
@@ -9732,8 +9732,8 @@
       "name": "Skyve [BETA]",
       "author": "TDW",
       "summary": "The all-in-one mod manager for Cities: Skylines II and PDX Mods",
-      "version": "1.4.0",
-      "updated": "2026-12-02T21:09:47.000Z",
+      "version": "1.4.1",
+      "updated": "2026-12-17T21:47:04.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/7aab7b8d-14ae-407e-8015-a2894cf371d2/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11910,7 +11910,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 4
+    "online": 2
   },
   "patreonUrl": "",
   "warnings": [
