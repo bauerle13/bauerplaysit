@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:44:17.329Z",
+  "generatedAt": "2026-12-17T12:54:42.112Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 995,
+      "views": 1016,
       "isShort": false
     },
     {
@@ -57,7 +57,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 4161,
+      "views": 4169,
       "isShort": false
     },
     {
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6610,
+          "views": 6612,
           "isShort": false
         },
         {
@@ -212,7 +212,7 @@
           "published": "2026-02-07T17:00:41+00:00",
           "url": "https://www.youtube.com/watch?v=SbrICh86h1A",
           "thumb": "https://i.ytimg.com/vi/SbrICh86h1A/hqdefault.jpg",
-          "views": 1740,
+          "views": 1741,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 4161,
+          "views": 4203,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 995,
+          "views": 1016,
           "isShort": false
         }
       ],
@@ -11914,7 +11914,6 @@
   },
   "patreonUrl": "",
   "warnings": [
-    "Playlist \"Seabury\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_5nX0tw2dLaSRIJ2FS8iEeQ",
     "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)"
   ]
 }
