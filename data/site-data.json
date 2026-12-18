@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:12:51.497Z",
+  "generatedAt": "2026-12-18T12:35:01.625Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1035,
+      "views": 1037,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1168,
+      "views": 1170,
       "isShort": false
     },
     {
@@ -39,7 +39,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1660,
+      "views": 1661,
       "isShort": false
     },
     {
@@ -57,7 +57,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 4240,
+      "views": 4345,
       "isShort": false
     },
     {
@@ -84,7 +84,7 @@
       "published": "2026-06-15T12:52:13+00:00",
       "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
       "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-      "views": 2652,
+      "views": 2653,
       "isShort": false
     },
     {
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6620,
+          "views": 6622,
           "isShort": false
         },
         {
@@ -544,7 +544,7 @@
           "published": "2026-06-15T12:52:13+00:00",
           "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
           "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-          "views": 2652,
+          "views": 2653,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 4255,
+          "views": 4396,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1660,
+          "views": 1661,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1170,
+          "views": 1171,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 1035,
+          "views": 1037,
           "isShort": false
         }
       ],
