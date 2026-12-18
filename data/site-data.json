@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:35:01.625Z",
+  "generatedAt": "2026-12-18T21:54:23.534Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1037,
+      "views": 1040,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1170,
+      "views": 1172,
       "isShort": false
     },
     {
@@ -57,7 +57,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 4345,
+      "views": 4463,
       "isShort": false
     },
     {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 4396,
+          "views": 4463,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1171,
+          "views": 1172,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 1037,
+          "views": 1040,
           "isShort": false
         }
       ],
@@ -1421,6 +1421,28 @@
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/6056ec21-4a2e-46a4-ac9f-a99aaf3f087f/content/cover.jpg",
       "tags": [
         "Code Mod"
+      ],
+      "series": [
+        "saint-laurens-island"
+      ],
+      "notes": {}
+    },
+    {
+      "id": "114154",
+      "url": "https://mods.paradoxplaza.com/mods/114154/Windows",
+      "name": "[Deprecated] Tree Lined Road Pack",
+      "author": "brianrocha",
+      "summary": "This pack adds **14 roads** that include both trees and parking. ",
+      "version": "1.1",
+      "updated": "2026-12-18T20:14:00.000Z",
+      "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/29e24f7f-d848-4fa4-ad2d-91a310161643/content/cover.jpg",
+      "tags": [
+        "Code Mod",
+        "Prefab",
+        "UIRoadsLargeRoads",
+        "UIRoadsMediumRoads",
+        "UIRoadsSmallRoads",
+        "Bridge"
       ],
       "series": [
         "saint-laurens-island"
@@ -11073,28 +11095,6 @@
       "notes": {}
     },
     {
-      "id": "114154",
-      "url": "https://mods.paradoxplaza.com/mods/114154/Windows",
-      "name": "Tree Lined Road Pack",
-      "author": "brianrocha",
-      "summary": "This pack adds **14 roads** that include both trees and parking. ",
-      "version": "1.1",
-      "updated": "2025-12-04T16:23:08.000Z",
-      "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/29e24f7f-d848-4fa4-ad2d-91a310161643/content/cover.jpg",
-      "tags": [
-        "Code Mod",
-        "Prefab",
-        "UIRoadsLargeRoads",
-        "UIRoadsMediumRoads",
-        "UIRoadsSmallRoads",
-        "Bridge"
-      ],
-      "series": [
-        "saint-laurens-island"
-      ],
-      "notes": {}
-    },
-    {
       "id": "92859",
       "url": "https://mods.paradoxplaza.com/mods/92859/Windows",
       "name": "UK Pack",
@@ -11290,8 +11290,8 @@
       "name": "Urban Industrial District Pack",
       "author": "고등어밥상",
       "summary": "Urban Industrial District Pack",
-      "version": "1.1",
-      "updated": "2026-11-08T11:43:17.000Z",
+      "version": "1.2",
+      "updated": "2026-12-18T15:15:41.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/91f70958-5539-4273-84c4-487823d80a8f/content/cover.jpg",
       "tags": [
         "Building",
@@ -11910,7 +11910,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 2
+    "online": 6
   },
   "patreonUrl": "",
   "warnings": [
