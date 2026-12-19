@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:57:52.367Z",
+  "generatedAt": "2026-12-19T21:12:25.333Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1048,
+      "views": 1050,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1174,
+      "views": 1175,
       "isShort": false
     },
     {
@@ -57,7 +57,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 4763,
+      "views": 4805,
       "isShort": false
     },
     {
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6623,
+          "views": 6625,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 4763,
+          "views": 4805,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1174,
+          "views": 1175,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 1048,
+          "views": 1050,
           "isShort": false
         }
       ],
@@ -1434,7 +1434,7 @@
       "author": "brianrocha",
       "summary": "This pack adds **14 roads** that include both trees and parking. ",
       "version": "1.1",
-      "updated": "2026-12-18T20:14:00.000Z",
+      "updated": "2026-12-19T18:57:06.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/29e24f7f-d848-4fa4-ad2d-91a310161643/content/cover.jpg",
       "tags": [
         "Code Mod",
@@ -11910,7 +11910,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 4
+    "online": 8
   },
   "patreonUrl": "",
   "warnings": [
