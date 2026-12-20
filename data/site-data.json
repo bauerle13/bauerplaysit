@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:12:25.333Z",
+  "generatedAt": "2026-12-20T04:52:35.121Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -11910,10 +11910,14 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 8
+    "online": 5
   },
   "patreonUrl": "",
   "warnings": [
-    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)"
+    "YouTube channel: 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCH7D_HFfO4HscLAqmBNbgDg",
+    "Playlist \"Seabury\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_5nX0tw2dLaSRIJ2FS8iEeQ",
+    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)",
+    "Playlist \"Saint Laurens Island\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_4lE2vF2S6m8z-SM1eTM0dO",
+    "Playlist \"Oakhaven\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLMvwpovHlhwM"
   ]
 }
