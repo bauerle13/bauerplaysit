@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:27:33.804Z",
+  "generatedAt": "2026-12-21T15:00:18.761Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-20T17:13:48+00:00",
       "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
       "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-      "views": 153,
+      "views": 564,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1066,
+      "views": 1067,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1178,
+      "views": 1180,
       "isShort": false
     },
     {
@@ -66,7 +66,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 5209,
+      "views": 5374,
       "isShort": false
     },
     {
@@ -120,7 +120,7 @@
       "published": "2026-05-16T18:00:36+00:00",
       "url": "https://www.youtube.com/watch?v=jy3wAV8K6Xg",
       "thumb": "https://i.ytimg.com/vi/jy3wAV8K6Xg/hqdefault.jpg",
-      "views": 2379,
+      "views": 2381,
       "isShort": false
     },
     {
@@ -517,7 +517,7 @@
           "published": "2026-05-16T18:00:36+00:00",
           "url": "https://www.youtube.com/watch?v=jy3wAV8K6Xg",
           "thumb": "https://i.ytimg.com/vi/jy3wAV8K6Xg/hqdefault.jpg",
-          "views": 2379,
+          "views": 2381,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 5209,
+          "views": 5374,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1178,
+          "views": 1180,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 1066,
+          "views": 1067,
           "isShort": false
         },
         {
@@ -901,7 +901,7 @@
           "published": "2026-12-20T17:13:48+00:00",
           "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
           "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-          "views": 153,
+          "views": 564,
           "isShort": false
         }
       ],
@@ -10991,8 +10991,8 @@
       "name": "Tourism Overhaul",
       "author": "Meapy",
       "summary": "Fixes the tourism simulation: tourists arrive by plane, ferry and cruise ship, spend money in your shops, hotels and motels get their own zones, and the numbers finally mean something.",
-      "version": "2.3.1",
-      "updated": "2026-12-16T11:28:54.000Z",
+      "version": "2.3.2",
+      "updated": "2026-12-21T13:30:46.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/f9676f05-8a4f-447e-a2fb-a90b1a722315/content/cover.jpg",
       "tags": [
         "Code Mod"
