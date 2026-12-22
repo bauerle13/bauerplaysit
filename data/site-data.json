@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:28:04.186Z",
+  "generatedAt": "2026-12-22T13:53:35.593Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-20T17:13:48+00:00",
       "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
       "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-      "views": 985,
+      "views": 1477,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1070,
+      "views": 1073,
       "isShort": false
     },
     {
@@ -48,7 +48,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1671,
+      "views": 1674,
       "isShort": false
     },
     {
@@ -57,7 +57,7 @@
       "published": "2026-10-02T16:55:02+00:00",
       "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
       "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-      "views": 3688,
+      "views": 3690,
       "isShort": false
     },
     {
@@ -66,7 +66,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 5484,
+      "views": 5592,
       "isShort": false
     },
     {
@@ -129,7 +129,7 @@
       "published": "2026-05-02T16:01:17+00:00",
       "url": "https://www.youtube.com/watch?v=mHI5kyu2K18",
       "thumb": "https://i.ytimg.com/vi/mHI5kyu2K18/hqdefault.jpg",
-      "views": 4162,
+      "views": 4166,
       "isShort": false
     },
     {
@@ -158,7 +158,7 @@
           "published": "2026-01-16T13:40:13+00:00",
           "url": "https://www.youtube.com/watch?v=DwI54bb9s6A",
           "thumb": "https://i.ytimg.com/vi/DwI54bb9s6A/hqdefault.jpg",
-          "views": 6626,
+          "views": 6630,
           "isShort": false
         },
         {
@@ -284,7 +284,7 @@
           "published": "2026-03-12T16:01:34+00:00",
           "url": "https://www.youtube.com/watch?v=xyAnW30H7r4",
           "thumb": "https://i.ytimg.com/vi/xyAnW30H7r4/hqdefault.jpg",
-          "views": 1837,
+          "views": 1838,
           "isShort": false
         }
       ],
@@ -508,7 +508,7 @@
           "published": "2026-05-02T16:01:17+00:00",
           "url": "https://www.youtube.com/watch?v=mHI5kyu2K18",
           "thumb": "https://i.ytimg.com/vi/mHI5kyu2K18/hqdefault.jpg",
-          "views": 4162,
+          "views": 4166,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 5484,
+          "views": 5591,
           "isShort": false
         },
         {
@@ -856,7 +856,7 @@
           "published": "2026-10-02T16:55:02+00:00",
           "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
           "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-          "views": 3688,
+          "views": 3690,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1671,
+          "views": 1674,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 1070,
+          "views": 1073,
           "isShort": false
         },
         {
@@ -901,7 +901,7 @@
           "published": "2026-12-20T17:13:48+00:00",
           "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
           "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-          "views": 985,
+          "views": 1473,
           "isShort": false
         }
       ],
@@ -4510,7 +4510,7 @@
       "author": "Valex.",
       "summary": "Architectural style: Modernism",
       "version": "2.1",
-      "updated": "2026-12-06T16:00:36.000Z",
+      "updated": "2026-12-22T09:18:16.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/1da8783a-2164-423c-ae6e-e499ad899249/content/cover.jpg",
       "tags": [
         "Building",
@@ -11845,8 +11845,8 @@
       "name": "Write Everywhere",
       "author": "klyte45",
       "summary": "Write texts in the CS2 world!",
-      "version": "2.1.1.0",
-      "updated": "2026-12-13T08:08:20.000Z",
+      "version": "2.2.0.1225",
+      "updated": "2026-12-22T02:40:34.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/b1036b05-7829-40bc-a213-0cb9c0b8035b/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11919,7 +11919,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 4
+    "online": 5
   },
   "patreonUrl": "",
   "warnings": [
