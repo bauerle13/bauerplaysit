@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:38:22.581Z",
+  "generatedAt": "2026-12-23T22:51:42.985Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-20T17:13:48+00:00",
       "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
       "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-      "views": 1836,
+      "views": 1950,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1076,
+      "views": 1077,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1186,
+      "views": 1187,
       "isShort": false
     },
     {
@@ -48,7 +48,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1680,
+      "views": 1682,
       "isShort": false
     },
     {
@@ -66,7 +66,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 5604,
+      "views": 5605,
       "isShort": false
     },
     {
@@ -93,7 +93,7 @@
       "published": "2026-06-15T12:52:13+00:00",
       "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
       "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-      "views": 2655,
+      "views": 2657,
       "isShort": false
     },
     {
@@ -544,7 +544,7 @@
           "published": "2026-06-15T12:52:13+00:00",
           "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
           "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-          "views": 2655,
+          "views": 2657,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 5604,
+          "views": 5605,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1680,
+          "views": 1682,
           "isShort": false
         },
         {
@@ -874,7 +874,7 @@
           "published": "2026-11-01T14:00:24+00:00",
           "url": "https://www.youtube.com/watch?v=uYTee-O6IPo",
           "thumb": "https://i.ytimg.com/vi/uYTee-O6IPo/hqdefault.jpg",
-          "views": 1342,
+          "views": 1343,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1186,
+          "views": 1187,
           "isShort": false
         },
         {
@@ -901,7 +901,7 @@
           "published": "2026-12-20T17:13:48+00:00",
           "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
           "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-          "views": 1850,
+          "views": 1950,
           "isShort": false
         }
       ],
@@ -2866,7 +2866,7 @@
       "author": "civicbeaver",
       "summary": "Beaverly Falls Premium Mall",
       "version": "2",
-      "updated": "2026-09-05T20:26:04.000Z",
+      "updated": "2026-12-23T17:17:38.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/8877fc01-47f0-4298-a742-97d132b3ba5f/content/cover.jpg",
       "tags": [
         "Building",
@@ -4087,11 +4087,11 @@
     {
       "id": "130627",
       "url": "https://mods.paradoxplaza.com/mods/130627/Windows",
-      "name": "Dans Rural Services Pack",
+      "name": "DEPRECIATED Dans Rural Services Pack",
       "author": "DanielVNZ",
-      "summary": "My inspiration behind this pack was when I was making small towns around my city, I wanted small local options for services without having massive buildings in a small town.",
+      "summary": "DEPRECIATED",
       "version": "1.1",
-      "updated": "2026-05-03T02:59:50.000Z",
+      "updated": "2026-12-23T21:54:32.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/4c4a488e-4950-4736-ab99-22f36b36c6da/content/cover.jpg",
       "tags": [
         "Building",
@@ -4302,7 +4302,7 @@
       "author": "DanielVNZ",
       "summary": "Asset Pack Icon for all DVNZ packs. ",
       "version": "",
-      "updated": "2026-01-03T21:33:16.000Z",
+      "updated": "2026-12-23T21:16:14.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/a8879a8c-a4ab-4073-bc73-f2c49a1aeba8/content/cover.jpg",
       "tags": [
         "Prefab",
@@ -5372,7 +5372,7 @@
       "author": "civicbeaver",
       "summary": "H&M",
       "version": "",
-      "updated": "2026-09-05T20:28:06.000Z",
+      "updated": "2026-12-23T17:16:30.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/4a44b906-25be-4a03-ae8a-3165e5120ff6/content/cover.jpg",
       "tags": [
         "Building",
@@ -10673,7 +10673,7 @@
       "author": "civicbeaver",
       "summary": "The Home Depot",
       "version": "2",
-      "updated": "2026-09-05T20:27:54.000Z",
+      "updated": "2026-12-23T17:18:03.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/62b7462b-1eea-4116-a73b-672023ef809d/content/cover.jpg",
       "tags": [
         "Building",
@@ -10717,7 +10717,7 @@
       "author": "civicbeaver",
       "summary": "The Mall at Beaverdale",
       "version": "2",
-      "updated": "2026-09-05T20:22:35.000Z",
+      "updated": "2026-12-23T17:16:59.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/049a135d-1773-4555-bc76-0547a9dec4f5/content/cover.jpg",
       "tags": [
         "Building",
@@ -11919,7 +11919,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 4
+    "online": 6
   },
   "patreonUrl": "",
   "warnings": [
