@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:44:06.527Z",
+  "generatedAt": "2026-12-24T22:47:53.592Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-20T17:13:48+00:00",
       "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
       "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-      "views": 2035,
+      "views": 2042,
       "isShort": false
     },
     {
@@ -21,7 +21,7 @@
       "published": "2026-12-13T21:28:35+00:00",
       "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
       "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-      "views": 1077,
+      "views": 1081,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1188,
+      "views": 1192,
       "isShort": false
     },
     {
@@ -66,7 +66,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 5620,
+      "views": 5633,
       "isShort": false
     },
     {
@@ -93,7 +93,7 @@
       "published": "2026-06-15T12:52:13+00:00",
       "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
       "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-      "views": 2657,
+      "views": 2658,
       "isShort": false
     },
     {
@@ -544,7 +544,7 @@
           "published": "2026-06-15T12:52:13+00:00",
           "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
           "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-          "views": 2657,
+          "views": 2658,
           "isShort": false
         },
         {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 5620,
+          "views": 5630,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1188,
+          "views": 1192,
           "isShort": false
         },
         {
@@ -892,7 +892,7 @@
           "published": "2026-12-13T21:28:35+00:00",
           "url": "https://www.youtube.com/watch?v=LwQ00aM1v_4",
           "thumb": "https://i.ytimg.com/vi/LwQ00aM1v_4/hqdefault.jpg",
-          "views": 1077,
+          "views": 1081,
           "isShort": false
         },
         {
@@ -901,7 +901,7 @@
           "published": "2026-12-20T17:13:48+00:00",
           "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
           "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-          "views": 2035,
+          "views": 2042,
           "isShort": false
         }
       ],
@@ -3152,10 +3152,12 @@
       "author": "cxhe",
       "summary": "Create custom bridges from available roads and tracks, with 3D previews and supported double-deck styles.",
       "version": "26.12.24",
-      "updated": "2026-12-24T10:38:38.000Z",
+      "updated": "2026-12-24T16:32:03.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/8f410882-e031-4dca-b569-2e049c9b08d4/content/cover.jpg",
       "tags": [
         "Code Mod",
+        "UIElectricity",
+        "UIRoads",
         "Bridge"
       ],
       "series": [
@@ -11845,8 +11847,8 @@
       "name": "Write Everywhere",
       "author": "klyte45",
       "summary": "Write texts in the CS2 world!",
-      "version": "2.2.2.1225",
-      "updated": "2026-12-24T08:26:27.000Z",
+      "version": "2.2.1225.0",
+      "updated": "2026-12-24T21:39:25.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/b1036b05-7829-40bc-a213-0cb9c0b8035b/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11919,7 +11921,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 3
+    "online": 7
   },
   "patreonUrl": "",
   "warnings": [
