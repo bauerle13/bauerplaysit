@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:05:20.010Z",
+  "generatedAt": "2026-12-27T22:10:24.163Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -57,7 +57,7 @@
       "published": "2026-10-02T16:55:02+00:00",
       "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
       "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-      "views": 3692,
+      "views": 3693,
       "isShort": false
     },
     {
@@ -93,7 +93,7 @@
       "published": "2026-06-15T12:52:13+00:00",
       "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
       "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-      "views": 2658,
+      "views": 2660,
       "isShort": false
     },
     {
@@ -138,7 +138,7 @@
       "published": "2026-04-24T17:01:03+00:00",
       "url": "https://www.youtube.com/watch?v=cKP_F2UvMBA",
       "thumb": "https://i.ytimg.com/vi/cKP_F2UvMBA/hqdefault.jpg",
-      "views": 2752,
+      "views": 2753,
       "isShort": false
     }
   ],
@@ -176,7 +176,7 @@
           "published": "2026-01-23T12:05:50+00:00",
           "url": "https://www.youtube.com/watch?v=aoQX8Y1Ahuw",
           "thumb": "https://i.ytimg.com/vi/aoQX8Y1Ahuw/hqdefault.jpg",
-          "views": 1016,
+          "views": 1017,
           "isShort": false
         },
         {
@@ -248,7 +248,7 @@
           "published": "2026-02-26T17:01:23+00:00",
           "url": "https://www.youtube.com/watch?v=ji7u6y0cP3Q",
           "thumb": "https://i.ytimg.com/vi/ji7u6y0cP3Q/hqdefault.jpg",
-          "views": 2071,
+          "views": 2072,
           "isShort": false
         },
         {
@@ -544,7 +544,7 @@
           "published": "2026-06-15T12:52:13+00:00",
           "url": "https://www.youtube.com/watch?v=hFh4VtVJ8gg",
           "thumb": "https://i.ytimg.com/vi/hFh4VtVJ8gg/hqdefault.jpg",
-          "views": 2658,
+          "views": 2660,
           "isShort": false
         },
         {
@@ -856,7 +856,7 @@
           "published": "2026-10-02T16:55:02+00:00",
           "url": "https://www.youtube.com/watch?v=NS19-jCvk2Q",
           "thumb": "https://i.ytimg.com/vi/NS19-jCvk2Q/hqdefault.jpg",
-          "views": 3692,
+          "views": 3693,
           "isShort": false
         },
         {
@@ -3286,8 +3286,8 @@
       "name": "BugsyG Plant Pack",
       "author": "Bugsbugme",
       "summary": "More vanilla plant and tree variations",
-      "version": "1.4.6",
-      "updated": "2026-11-17T01:41:26.000Z",
+      "version": "1.5.0",
+      "updated": "2026-12-27T20:51:54.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5a826776-9037-46e5-be6f-86967dc01f9b/content/cover.jpg",
       "tags": [
         "Prop",
@@ -3297,6 +3297,7 @@
         "UIVegetation",
         "UIProps",
         "UIPropsPlantpots",
+        "Net",
         "Plant",
         "AssetPack"
       ],
@@ -11921,7 +11922,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 6
+    "online": 7
   },
   "patreonUrl": "",
   "warnings": [
