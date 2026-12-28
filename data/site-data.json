@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:10:24.163Z",
+  "generatedAt": "2026-12-28T06:13:41.954Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -3285,9 +3285,9 @@
       "url": "https://mods.paradoxplaza.com/mods/142815/Windows",
       "name": "BugsyG Plant Pack",
       "author": "Bugsbugme",
-      "summary": "More vanilla plant and tree variations",
+      "summary": "More vanilla plant and tree variations.",
       "version": "1.5.0",
-      "updated": "2026-12-27T20:51:54.000Z",
+      "updated": "2026-12-27T22:33:11.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5a826776-9037-46e5-be6f-86967dc01f9b/content/cover.jpg",
       "tags": [
         "Prop",
@@ -11922,10 +11922,14 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 7
+    "online": 6
   },
   "patreonUrl": "",
   "warnings": [
-    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)"
+    "YouTube channel: 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCH7D_HFfO4HscLAqmBNbgDg",
+    "Playlist \"Seabury\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_5nX0tw2dLaSRIJ2FS8iEeQ",
+    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)",
+    "Playlist \"Saint Laurens Island\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_4lE2vF2S6m8z-SM1eTM0dO",
+    "Playlist \"Oakhaven\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLMvwpovHlhwM"
   ]
 }
