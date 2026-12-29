@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:33:45.411Z",
+  "generatedAt": "2026-12-29T01:48:23.060Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -12,7 +12,7 @@
       "published": "2026-12-20T17:13:48+00:00",
       "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
       "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-      "views": 2064,
+      "views": 2065,
       "isShort": false
     },
     {
@@ -30,7 +30,7 @@
       "published": "2026-12-04T15:55:49+00:00",
       "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
       "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-      "views": 1194,
+      "views": 1193,
       "isShort": false
     },
     {
@@ -48,7 +48,7 @@
       "published": "2026-10-17T15:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
       "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-      "views": 1692,
+      "views": 1693,
       "isShort": false
     },
     {
@@ -66,7 +66,7 @@
       "published": "2026-09-26T15:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
       "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-      "views": 5675,
+      "views": 5678,
       "isShort": false
     },
     {
@@ -847,7 +847,7 @@
           "published": "2026-09-26T15:00:13+00:00",
           "url": "https://www.youtube.com/watch?v=ieAkfs6jRdI",
           "thumb": "https://i.ytimg.com/vi/ieAkfs6jRdI/hqdefault.jpg",
-          "views": 5675,
+          "views": 5678,
           "isShort": false
         },
         {
@@ -865,7 +865,7 @@
           "published": "2026-10-17T15:00:23+00:00",
           "url": "https://www.youtube.com/watch?v=VUC-SAqBmXw",
           "thumb": "https://i.ytimg.com/vi/VUC-SAqBmXw/hqdefault.jpg",
-          "views": 1692,
+          "views": 1693,
           "isShort": false
         },
         {
@@ -883,7 +883,7 @@
           "published": "2026-12-04T15:55:49+00:00",
           "url": "https://www.youtube.com/watch?v=z3Tu460lgG4",
           "thumb": "https://i.ytimg.com/vi/z3Tu460lgG4/hqdefault.jpg",
-          "views": 1194,
+          "views": 1193,
           "isShort": false
         },
         {
@@ -901,7 +901,7 @@
           "published": "2026-12-20T17:13:48+00:00",
           "url": "https://www.youtube.com/watch?v=qFp93QP81Lc",
           "thumb": "https://i.ytimg.com/vi/qFp93QP81Lc/hqdefault.jpg",
-          "views": 2064,
+          "views": 2065,
           "isShort": false
         }
       ],
@@ -1341,7 +1341,7 @@
       "author": "fraggn.aut",
       "summary": "Church Asset Pack",
       "version": "1.0.2",
-      "updated": "2026-08-26T11:48:34.000Z",
+      "updated": "2026-12-28T21:09:05.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/5bdb44b9-e33d-4bcc-a936-6fe0c526d875/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1358,7 +1358,7 @@
       "author": "fraggn.aut",
       "summary": "(FRPP-CN)\nshared render prefabs for all my other mods\n",
       "version": "1.0.2",
-      "updated": "2026-08-26T11:50:33.000Z",
+      "updated": "2026-12-28T21:07:10.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/56e9ab6b-183b-429f-8872-2b226977f62d/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1375,7 +1375,7 @@
       "author": "fraggn.aut",
       "summary": " (FRPP-FRUK)\nshared render prefabs for all my other mods",
       "version": "1.0.2",
-      "updated": "2026-08-26T11:47:33.000Z",
+      "updated": "2026-12-28T21:07:11.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/1fa4bb31-6422-4261-80df-947f523e8c02/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1392,7 +1392,7 @@
       "author": "fraggn.aut",
       "summary": "(FRPP-GER)\nshared render prefabs for all my other mods",
       "version": "1.0.1",
-      "updated": "2026-08-26T11:51:09.000Z",
+      "updated": "2026-12-28T21:07:29.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/f66959cc-bccc-4155-8251-563559b893ed/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1409,7 +1409,7 @@
       "author": "fraggn.aut",
       "summary": "(FRPP-NL)\nshared render prefabs for all my other mods\n",
       "version": "1.0.1",
-      "updated": "2026-08-26T11:49:33.000Z",
+      "updated": "2026-12-28T21:07:30.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/2f6e0b52-ade3-4818-a8b7-fd1be7d3be28/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1426,7 +1426,7 @@
       "author": "fraggn.aut",
       "summary": "(FRPP-Vanilla)\nshared render prefabs for all my other mods",
       "version": "1.2.3",
-      "updated": "2026-08-26T11:46:28.000Z",
+      "updated": "2026-12-28T21:09:04.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/6056ec21-4a2e-46a4-ac9f-a99aaf3f087f/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -1465,7 +1465,7 @@
       "author": "fraggn.aut",
       "summary": "UK Naval Memorial Monument Prop",
       "version": "1.0.1",
-      "updated": "2026-08-26T11:51:27.000Z",
+      "updated": "2026-12-28T21:07:30.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/32625409-2bb0-42b7-8d80-e5261b019c7d/content/cover.jpg",
       "tags": [
         "Code Mod"
@@ -11922,7 +11922,7 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 4
+    "online": 6
   },
   "patreonUrl": "",
   "warnings": [
