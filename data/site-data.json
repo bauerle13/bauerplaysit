@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:33:44.645Z",
+  "generatedAt": "2026-12-31T06:09:23.043Z",
   "channel": {
     "id": "UCH7D_HFfO4HscLAqmBNbgDg",
     "title": "BauerPlaysIt",
@@ -3944,7 +3944,7 @@
       "author": "uzacha",
       "summary": "한국의 서울에 있는 건대입구역을 모티브로 만든 고가전철역입니다",
       "version": "1.1.1",
-      "updated": "2026-09-07T16:09:59.000Z",
+      "updated": "2026-12-31T03:53:52.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/7b7a61f1-5948-420d-852e-7229845feecb/content/cover.jpg",
       "tags": [
         "Building",
@@ -3970,7 +3970,7 @@
       "author": "uzacha",
       "summary": "대한민국 서울에 있는 강변역 느낌의 고가 전철역 에셋입니다",
       "version": "1.1.0",
-      "updated": "2026-09-07T16:08:54.000Z",
+      "updated": "2026-12-31T03:53:53.000Z",
       "thumb": "https://modscontent.paradox-interactive.com/cities_skylines_2/28c6fd0c-6982-4f48-9467-f3b9ddac0f8b/content/cover.jpg",
       "tags": [
         "Building",
@@ -11922,10 +11922,14 @@
     "name": "BauerPlaysIt",
     "icon": "https://cdn.discordapp.com/icons/1457070938209390614/3d69f3a1382640bad9d4511f02807e03.png?size=128",
     "members": 35,
-    "online": 5
+    "online": 6
   },
   "patreonUrl": "",
   "warnings": [
-    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)"
+    "YouTube channel: 503 https://www.youtube.com/feeds/videos.xml?channel_id=UCH7D_HFfO4HscLAqmBNbgDg",
+    "Playlist \"Seabury\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_5nX0tw2dLaSRIJ2FS8iEeQ",
+    "\"Seabury\" playset: playset is private, set it to Public on Paradox Mods (kept last good list)",
+    "Playlist \"Saint Laurens Island\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLnFx85HKDI_4lE2vF2S6m8z-SM1eTM0dO",
+    "Playlist \"Oakhaven\": 503 https://www.youtube.com/feeds/videos.xml?playlist_id=PLMvwpovHlhwM"
   ]
 }
